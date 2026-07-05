@@ -238,7 +238,7 @@ export function TermsPage() {
           <section>
             <h2 className="text-base font-semibold text-foreground mb-3">10. AI-Powered Features</h2>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Buildboard offers an "Explain This" feature powered by Google's Gemini API. This feature generates plain-language explanations of posts.
+              Buildboard offers an "Explain This" feature powered by Groq's Llama API. This feature generates plain-language explanations of posts.
             </p>
             <ul className="text-sm text-muted-foreground leading-relaxed list-disc pl-6 mt-2">
               <li>AI-generated explanations are provided for informational and entertainment purposes only</li>

@@ -125,9 +125,9 @@ export function PrivacyPage() {
               Supabase is our database, file storage, and authentication provider. All user data — including your email address, display name, posts, comments, profile picture, and session tokens — is stored on Supabase's servers. Supabase is SOC 2 Type 2 compliant and processes data in accordance with their own privacy policy available at supabase.com/privacy.
             </p>
 
-            <h3 className="text-sm font-medium text-foreground mb-2 mt-4">4.2 Google Gemini API</h3>
+            <h3 className="text-sm font-medium text-foreground mb-2 mt-4">4.2 Groq Llama API</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              When you or another user clicks the "Explain This" button on a post, the post's title and description are sent to Google's Gemini API to generate a plain-language explanation. No personal identifying information is sent — only the post content itself. Google processes this data in accordance with their API Terms of Service and Privacy Policy.
+              When you or another user clicks the "Explain This" button on a post, the post's title and description are sent to Groq's Llama API to generate a plain-language explanation. No personal identifying information is sent — only the post content itself. Groq processes this data in accordance with their API Terms of Service and Privacy Policy.
             </p>
 
             <h3 className="text-sm font-medium text-foreground mb-2 mt-4">4.3 OpenAI Moderation API</h3>
